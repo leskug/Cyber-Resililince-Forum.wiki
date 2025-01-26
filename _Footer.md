@@ -1,0 +1,1 @@
+![CRF logo](https://e1zrt-my.sharepoint.com/:i:/r/personal/lesku_gergely_euroone_hu/Documents/Esem%C3%A9ny/2025.06.12_CyberSummit_Budapest_2025/CRF_logo_2025.jpg?csf=1&web=1&e=D0GoyJ)
