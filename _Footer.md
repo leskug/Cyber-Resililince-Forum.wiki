@@ -1,1 +1,2 @@
-![CRF_logo_2025](https://github.com/user-attachments/assets/b92e101d-cbd9-4f79-935c-10d7ad6b7404)
+
+![CRF_logo_2025_small](https://github.com/user-attachments/assets/b072ce7c-0117-4205-914f-4a8dcb69ceff)
